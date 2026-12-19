@@ -1,0 +1,28 @@
+# Resume Match Analyzer
+
+A fast, free, and privacy-friendly open-source web app that compares your resume against any job description right in your browser.
+
+🔗 **Live Demo:** https://YOUR-USERNAME.github.io/resume-match-analyzer/
+
+## Features
+- **Instant Match Score:** Calculates a keyword match percentage between your resume and a job description.
+- **Keyword Breakdown:** Highlights both **matched** and **missing** keywords so you can quickly tailor your resume.
+- **100% Client-Side & Private:** Everything runs locally in your browser—no data is uploaded or stored on any server.
+- **Sample Data Mode:** Test how it works in one click.
+- **Responsive Design:** Works cleanly on both desktop and mobile screens.
+
+## How to Run Locally
+1. Clone or download this repository.
+2. Open `index.html` in any modern web browser.
+3. No build tools, server setup, or dependencies required.
+
+## Tech Stack
+- HTML5
+- CSS3
+- Vanilla JavaScript
+
+## Contributing
+Contributions, bug reports, and feature ideas are welcome! Feel free to open an issue or submit a pull request.
+
+## License
+Distributed under the MIT License. See `LICENSE` for more information.
