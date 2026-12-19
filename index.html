@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume Match Analyzer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Resume Match Analyzer</h1>
+      <p>Compare your resume against any job description directly in your browser. Fast, free, and private.</p>
+    </header>
+
+    <main>
+      <div class="input-grid">
+        <div class="card">
+          <label for="resumeText">Your Resume</label>
+          <textarea id="resumeText" placeholder="Paste your resume text here..."></textarea>
+        </div>
+        <div class="card">
+          <label for="jobText">Job Description</label>
+          <textarea id="jobText" placeholder="Paste the job description here..."></textarea>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="analyzeBtn" class="btn-primary">Analyze Match</button>
+        <button id="sampleBtn" class="btn-secondary">Try Sample Data</button>
+        <button id="clearBtn" class="btn-outline">Clear</button>
+      </div>
+
+      <section id="results" class="results hidden">
+        <div class="score-card">
+          <div class="score-circle">
+            <span id="matchScore">0%</span>
+          </div>
+          <div class="score-details">
+            <h2 id="scoreLabel">Match Score</h2>
+            <p id="scoreSummary"></p>
+          </div>
+        </div>
+
+        <div class="keywords-grid">
+          <div class="card">
+            <h3>Matched Keywords (<span id="matchedCount">0</span>)</h3>
+            <div id="matchedKeywords" class="tags matched"></div>
+          </div>
+          <div class="card">
+            <h3>Missing Keywords (<span id="missingCount">0</span>)</h3>
+            <div id="missingKeywords" class="tags missing"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Built as an open-source tool. All analysis happens locally in your browser—no data is sent to any server.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
